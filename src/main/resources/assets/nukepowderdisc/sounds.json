@@ -1,0 +1,10 @@
+{
+	"music_disc.nuke_powder": {
+		"sounds": [
+			{
+				"name": "nukepowderdisc:records/nuke_powder",
+				"stream": true
+			}
+		]
+	}
+}

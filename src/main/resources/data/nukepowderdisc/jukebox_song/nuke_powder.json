@@ -1,0 +1,8 @@
+{
+	"sound_event": "nukepowderdisc:music_disc.nuke_powder",
+	"description": {
+		"text": "Nuke-Powder"
+	},
+	"length_in_seconds": 189.0,
+	"comparator_output": 10
+}
